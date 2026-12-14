@@ -1,0 +1,29 @@
+{
+  "authors": [
+    "Developer"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "fabricloader": ">=0.20.1",
+    "java": ">=21",
+    "minecraft": "~1.21.11"
+  },
+  "description": "A Fabric mod created with Modium.",
+  "entrypoints": {
+    "client": [
+      "com.gg.lowmine.client.LowmineModClient"
+    ],
+    "main": [
+      "com.gg.lowmine.LowmineMod",
+      "com.gg.lowmine.client.danobloco"
+      
+    ]
+  },
+  "environment": "*",
+  "icon": "assets/lowmine/icon.png",
+  "id": "lowmine",
+  "license": "MIT",
+  "name": "lowmine",
+  "schemaVersion": 1,
+  "version": "${version}"
+}
