@@ -19,5 +19,4 @@ Apesar de estar dentro da pasta `client`, ele implementa `ModInitializer` e est√
 
 
 
-ALIAS TEM QUE SER UM BLOCO QUE PRECISA DE  FERRAMENTA PRA QUEBRAR
-DAI SIM VC TOMA DANO
+
